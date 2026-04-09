@@ -28,7 +28,7 @@ namespace pryRegistros
         private RegCli[] Clientes = new RegCli[10];
 
         private Int32 IND = 0;
-        private void btnCargar_Click(object sender, EventArgs e)
+        private void btnCargar_Click_1(object sender, EventArgs e)
         {
             if (IND < Clientes.Length)
             {
@@ -51,20 +51,20 @@ namespace pryRegistros
                     txtDeuda.Text = "";
                     txtLimite.Text = "";
                 }
-
                 else
                 {
-                    MessageBox.Show("Código existente");
+                    MessageBox.Show("Código existente, ingrese otro");
                     txtCodigo.Text = "";
                 }
             }
-
             else
             {
                 MessageBox.Show("No es posible cargar mas clientes");
             }
             Listar();
         }
+
+
         private void btnListar_Click(object sender, EventArgs e)
         {
             Listar();
