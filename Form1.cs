@@ -28,7 +28,8 @@ namespace pryRegistros
         private RegCli[] Clientes = new RegCli[10];
 
         private Int32 IND = 0;
-        private void btnCargar_Click_1(object sender, EventArgs e)
+
+        private void btnCargar_Click(object sender, EventArgs e)
         {
             if (IND < Clientes.Length)
             {
@@ -65,10 +66,6 @@ namespace pryRegistros
         }
 
 
-        private void btnListar_Click(object sender, EventArgs e)
-        {
-            Listar();
-        }
         private void Listar()
         {
             Decimal total = 0;
@@ -97,23 +94,7 @@ namespace pryRegistros
                 btnCargar.Enabled = false;
             }
         }
-        private void txtCodigo_TextChanged(object sender, EventArgs e)
-        {
-            ControlarCajas();
-        }
-        private void txtNombre_TextChanged(object sender, EventArgs e)
-        {
-            ControlarCajas();
-        }
-        private void txtDeuda_TextChanged(object sender, EventArgs e)
-        {
-            ControlarCajas();
-        }
-        private void txtLimite_TextChanged(object sender, EventArgs e)
-        {
-            ControlarCajas();
-        }
-
+    
         private void precarga()
         {
             Clientes[IND].Codigo = 10;
@@ -148,5 +129,32 @@ namespace pryRegistros
             }
             lblTotalD.Text = total.ToString();
         }
+
+        private void txtCodigo_TextChanged_1(object sender, EventArgs e)
+        {
+            ControlarCajas();
+        }
+
+        private void txtNombre_TextChanged_1(object sender, EventArgs e)
+        {
+            ControlarCajas();
+        }
+
+        private void txtDeuda_TextChanged_1(object sender, EventArgs e)
+        {
+            ControlarCajas();
+        }
+
+        private void txtLimite_TextChanged_1(object sender, EventArgs e)
+        {
+            ControlarCajas();
+        }
+
+        private void btnListar_Click_1(object sender, EventArgs e)
+        {
+            Listar();
+        }
+
+       
     }
 }

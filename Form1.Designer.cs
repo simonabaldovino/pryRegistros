@@ -75,7 +75,6 @@
             // 
             // btnCargar
             // 
-            this.btnCargar.Enabled = false;
             this.btnCargar.Location = new System.Drawing.Point(346, 101);
             this.btnCargar.Margin = new System.Windows.Forms.Padding(2);
             this.btnCargar.Name = "btnCargar";
@@ -83,6 +82,7 @@
             this.btnCargar.TabIndex = 8;
             this.btnCargar.Text = "Cargar";
             this.btnCargar.UseVisualStyleBackColor = true;
+            this.btnCargar.Click += new System.EventHandler(this.btnCargar_Click);
             // 
             // txtNombre
             // 
@@ -91,6 +91,7 @@
             this.txtNombre.Name = "txtNombre";
             this.txtNombre.Size = new System.Drawing.Size(163, 20);
             this.txtNombre.TabIndex = 7;
+            this.txtNombre.TextChanged += new System.EventHandler(this.txtNombre_TextChanged_1);
             // 
             // txtLimite
             // 
@@ -99,6 +100,7 @@
             this.txtLimite.Name = "txtLimite";
             this.txtLimite.Size = new System.Drawing.Size(163, 20);
             this.txtLimite.TabIndex = 6;
+            this.txtLimite.TextChanged += new System.EventHandler(this.txtLimite_TextChanged_1);
             // 
             // lblLimite
             // 
@@ -140,6 +142,7 @@
             this.txtDeuda.Name = "txtDeuda";
             this.txtDeuda.Size = new System.Drawing.Size(76, 20);
             this.txtDeuda.TabIndex = 2;
+            this.txtDeuda.TextChanged += new System.EventHandler(this.txtDeuda_TextChanged_1);
             // 
             // txtCodigo
             // 
@@ -148,6 +151,7 @@
             this.txtCodigo.Name = "txtCodigo";
             this.txtCodigo.Size = new System.Drawing.Size(76, 20);
             this.txtCodigo.TabIndex = 1;
+            this.txtCodigo.TextChanged += new System.EventHandler(this.txtCodigo_TextChanged_1);
             // 
             // lblCodigo
             // 
@@ -195,6 +199,7 @@
             this.btnListar.TabIndex = 10;
             this.btnListar.Text = "Listar";
             this.btnListar.UseVisualStyleBackColor = true;
+            this.btnListar.Click += new System.EventHandler(this.btnListar_Click_1);
             // 
             // btnDeudores
             // 
