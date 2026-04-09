@@ -132,5 +132,21 @@ namespace pryRegistros
             Clientes[IND].Limite = 30000;
             IND++;
         }
+
+        private void btnDeudores_Click(object sender, EventArgs e)
+        {
+            Decimal total = 0;
+            dgvClientes.Rows.Clear();
+            for (Int32 i = 0; i < IND; i++)
+            {
+                if(Clientes[i].Deuda > 0)
+                {
+                    dgvClientes.Rows.Add(Clientes[i].Codigo, Clientes[i].Nombre, Clientes[i].Limite, Clientes[i].Deuda);
+                    total = total + Clientes[i].Deuda;
+                }
+                
+            }
+            lblTotalD.Text = total.ToString();
+        }
     }
 }

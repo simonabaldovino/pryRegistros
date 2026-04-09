@@ -204,6 +204,7 @@
             this.btnDeudores.TabIndex = 9;
             this.btnDeudores.Text = "Listar deudores";
             this.btnDeudores.UseVisualStyleBackColor = true;
+            this.btnDeudores.Click += new System.EventHandler(this.btnDeudores_Click);
             // 
             // lblTotalDeuda
             // 
