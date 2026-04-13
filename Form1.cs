@@ -17,35 +17,25 @@ namespace pryRegistros
             InitializeComponent();
         }
 
-        private struct RegCli
-        {
-            public Int32 Codigo;
-            public String Nombre;
-            public Decimal Deuda;
-            public Decimal Limite;
-        };
-
-        private RegCli[] Clientes = new RegCli[10];
-
-        private Int32 IND = 0;
+       
 
         private void btnCargar_Click(object sender, EventArgs e)
         {
-            if (IND < Clientes.Length)
+            if (Vector.IND < Vector.Clientes.Length)
             {
                 Int32 i = 0;
-                while (Clientes[i].Codigo != Convert.ToInt32(txtCodigo.Text) && i < IND)
+                while (Vector.Clientes[i].Codigo != Convert.ToInt32(txtCodigo.Text) && i < Vector.IND)
                 {
                     i++;
                 }
 
-                if (i == IND)
+                if (i == Vector.IND)
                 {
-                    Clientes[IND].Codigo = Convert.ToInt32(txtCodigo.Text);
-                    Clientes[IND].Nombre = txtNombre.Text;
-                    Clientes[IND].Deuda = Convert.ToDecimal(txtDeuda.Text);
-                    Clientes[IND].Limite = Convert.ToDecimal(txtLimite.Text);
-                    IND++;
+                    Vector.Clientes[Vector.IND].Codigo = Convert.ToInt32(txtCodigo.Text);
+                    Vector.Clientes[Vector.IND].Nombre = txtNombre.Text;
+                    Vector.Clientes[Vector.IND].Deuda = Convert.ToDecimal(txtDeuda.Text);
+                    Vector.Clientes[Vector.IND].Limite = Convert.ToDecimal(txtLimite.Text);
+                    Vector.IND++;
                     MessageBox.Show("Cliente cargado exitosamente");
                     txtCodigo.Text = "";
                     txtNombre.Text = "";
@@ -70,10 +60,10 @@ namespace pryRegistros
         {
             Decimal total = 0;
             dgvClientes.Rows.Clear();
-            for (Int32 i = 0; i < IND; i++)
+            for (Int32 i = 0; i < Vector.IND; i++)
             {
-                dgvClientes.Rows.Add(Clientes[i].Codigo, Clientes[i].Nombre, Clientes[i].Limite, Clientes[i].Deuda);
-                total = total + Clientes[i].Deuda;
+                dgvClientes.Rows.Add(Vector.Clientes[i].Codigo, Vector.Clientes[i].Nombre, Vector.Clientes[i].Limite, Vector.Clientes[i].Deuda);
+                total = total + Vector.Clientes[i].Deuda;
             }
             lblTotalD.Text = total.ToString();
         }
@@ -97,33 +87,33 @@ namespace pryRegistros
     
         private void precarga()
         {
-            Clientes[IND].Codigo = 10;
-            Clientes[IND].Nombre = "Ana";
-            Clientes[IND].Deuda = 1000;
-            Clientes[IND].Limite = 10000;
-            IND++;
-            Clientes[IND].Codigo = 20;
-            Clientes[IND].Nombre = "Diego";
-            Clientes[IND].Deuda = 0;
-            Clientes[IND].Limite = 20000;
-            IND++;
-            Clientes[IND].Codigo = 30;
-            Clientes[IND].Nombre = "María";
-            Clientes[IND].Deuda = 3000;
-            Clientes[IND].Limite = 30000;
-            IND++;
+            Vector.Clientes[Vector.IND].Codigo = 10;
+            Vector.Clientes[Vector.IND].Nombre = "Ana";
+            Vector.Clientes[Vector.IND].Deuda = 1000;
+            Vector.Clientes[Vector.IND].Limite = 10000;
+            Vector.IND++;
+            Vector.Clientes[Vector.IND].Codigo = 20;
+            Vector.Clientes[Vector.IND].Nombre = "Diego";
+            Vector.Clientes[Vector.IND].Deuda = 0;
+            Vector.Clientes[Vector.IND].Limite = 20000;
+            Vector.IND++;
+            Vector.Clientes[Vector.IND].Codigo = 30;
+            Vector.Clientes[Vector.IND].Nombre = "María";
+            Vector.Clientes[Vector.IND].Deuda = 3000;
+            Vector.Clientes[Vector.IND].Limite = 30000;
+            Vector.IND++;
         }
 
         private void btnDeudores_Click(object sender, EventArgs e)
         {
             Decimal total = 0;
             dgvClientes.Rows.Clear();
-            for (Int32 i = 0; i < IND; i++)
+            for (Int32 i = 0; i < Vector.IND; i++)
             {
-                if(Clientes[i].Deuda > 0)
+                if(Vector.Clientes[i].Deuda > 0)
                 {
-                    dgvClientes.Rows.Add(Clientes[i].Codigo, Clientes[i].Nombre, Clientes[i].Limite, Clientes[i].Deuda);
-                    total = total + Clientes[i].Deuda;
+                    dgvClientes.Rows.Add(Vector.Clientes[i].Codigo, Vector.Clientes[i].Nombre, Vector.Clientes[i].Limite, Vector.Clientes[i].Deuda);
+                    total = total + Vector.Clientes[i].Deuda;
                 }
                 
             }
