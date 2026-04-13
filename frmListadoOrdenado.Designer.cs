@@ -153,7 +153,7 @@
             this.ClientSize = new System.Drawing.Size(511, 443);
             this.Controls.Add(this.grpConsulta);
             this.Name = "frmListadoOrdenado";
-            this.Text = "frmListadoOrdenado";
+            this.Text = "Listado de clientes ordenados";
             this.grpConsulta.ResumeLayout(false);
             this.grpConsulta.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvListado)).EndInit();

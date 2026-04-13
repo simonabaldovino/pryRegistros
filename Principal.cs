@@ -20,8 +20,16 @@ namespace pryRegistros
         private void agregarNuevosaClientesToolStripMenuItem_Click(object sender, EventArgs e)
         {
             Form formulario = new Form1();
-           // formulario.MdiParent = this;
+            formulario.MdiParent = this;
             formulario.Show();
+        }
+
+        private void listadoDeClientesOrdenadosPorToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Form formulario = new frmListadoOrdenado();
+            formulario.MdiParent = this;
+            formulario.Show();
+
         }
     }
 }
