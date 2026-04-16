@@ -29,16 +29,16 @@
         private void InitializeComponent()
         {
             this.grpConsulta = new System.Windows.Forms.GroupBox();
-            this.lblCampo = new System.Windows.Forms.Label();
-            this.cboCampo = new System.Windows.Forms.ComboBox();
-            this.cboModo = new System.Windows.Forms.ComboBox();
-            this.lblModo = new System.Windows.Forms.Label();
+            this.btnListar = new System.Windows.Forms.Button();
             this.dgvListado = new System.Windows.Forms.DataGridView();
             this.Column1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column2 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column3 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column4 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.btnListar = new System.Windows.Forms.Button();
+            this.cboModo = new System.Windows.Forms.ComboBox();
+            this.lblModo = new System.Windows.Forms.Label();
+            this.cboCampo = new System.Windows.Forms.ComboBox();
+            this.lblCampo = new System.Windows.Forms.Label();
             this.grpConsulta.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvListado)).BeginInit();
             this.SuspendLayout();
@@ -58,49 +58,16 @@
             this.grpConsulta.TabStop = false;
             this.grpConsulta.Text = "Consulta de datos";
             // 
-            // lblCampo
+            // btnListar
             // 
-            this.lblCampo.AutoSize = true;
-            this.lblCampo.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCampo.Location = new System.Drawing.Point(24, 41);
-            this.lblCampo.Name = "lblCampo";
-            this.lblCampo.Size = new System.Drawing.Size(62, 18);
-            this.lblCampo.TabIndex = 0;
-            this.lblCampo.Text = "Campo";
-            // 
-            // cboCampo
-            // 
-            this.cboCampo.FormattingEnabled = true;
-            this.cboCampo.Items.AddRange(new object[] {
-            "Código",
-            "nombre",
-            "Límite",
-            "Deuda"});
-            this.cboCampo.Location = new System.Drawing.Point(92, 41);
-            this.cboCampo.Name = "cboCampo";
-            this.cboCampo.Size = new System.Drawing.Size(132, 21);
-            this.cboCampo.TabIndex = 1;
-            // 
-            // cboModo
-            // 
-            this.cboModo.FormattingEnabled = true;
-            this.cboModo.Items.AddRange(new object[] {
-            "Ascendente",
-            "Descendente"});
-            this.cboModo.Location = new System.Drawing.Point(308, 40);
-            this.cboModo.Name = "cboModo";
-            this.cboModo.Size = new System.Drawing.Size(132, 21);
-            this.cboModo.TabIndex = 3;
-            // 
-            // lblModo
-            // 
-            this.lblModo.AutoSize = true;
-            this.lblModo.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblModo.Location = new System.Drawing.Point(251, 44);
-            this.lblModo.Name = "lblModo";
-            this.lblModo.Size = new System.Drawing.Size(51, 18);
-            this.lblModo.TabIndex = 2;
-            this.lblModo.Text = "Modo";
+            this.btnListar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnListar.Location = new System.Drawing.Point(365, 361);
+            this.btnListar.Name = "btnListar";
+            this.btnListar.Size = new System.Drawing.Size(75, 25);
+            this.btnListar.TabIndex = 5;
+            this.btnListar.Text = "Listar";
+            this.btnListar.UseVisualStyleBackColor = true;
+            this.btnListar.Click += new System.EventHandler(this.btnListar_Click);
             // 
             // dgvListado
             // 
@@ -136,21 +103,55 @@
             this.Column4.HeaderText = "Deuda";
             this.Column4.Name = "Column4";
             // 
-            // btnListar
+            // cboModo
             // 
-            this.btnListar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnListar.Location = new System.Drawing.Point(365, 361);
-            this.btnListar.Name = "btnListar";
-            this.btnListar.Size = new System.Drawing.Size(75, 25);
-            this.btnListar.TabIndex = 5;
-            this.btnListar.Text = "Listar";
-            this.btnListar.UseVisualStyleBackColor = true;
+            this.cboModo.FormattingEnabled = true;
+            this.cboModo.Items.AddRange(new object[] {
+            "Ascendente",
+            "Descendente"});
+            this.cboModo.Location = new System.Drawing.Point(308, 40);
+            this.cboModo.Name = "cboModo";
+            this.cboModo.Size = new System.Drawing.Size(132, 21);
+            this.cboModo.TabIndex = 3;
+            // 
+            // lblModo
+            // 
+            this.lblModo.AutoSize = true;
+            this.lblModo.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblModo.Location = new System.Drawing.Point(251, 44);
+            this.lblModo.Name = "lblModo";
+            this.lblModo.Size = new System.Drawing.Size(51, 18);
+            this.lblModo.TabIndex = 2;
+            this.lblModo.Text = "Modo";
+            // 
+            // cboCampo
+            // 
+            this.cboCampo.FormattingEnabled = true;
+            this.cboCampo.Items.AddRange(new object[] {
+            "Código",
+            "nombre",
+            "Límite",
+            "Deuda"});
+            this.cboCampo.Location = new System.Drawing.Point(92, 41);
+            this.cboCampo.Name = "cboCampo";
+            this.cboCampo.Size = new System.Drawing.Size(132, 21);
+            this.cboCampo.TabIndex = 1;
+            // 
+            // lblCampo
+            // 
+            this.lblCampo.AutoSize = true;
+            this.lblCampo.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCampo.Location = new System.Drawing.Point(24, 41);
+            this.lblCampo.Name = "lblCampo";
+            this.lblCampo.Size = new System.Drawing.Size(62, 18);
+            this.lblCampo.TabIndex = 0;
+            this.lblCampo.Text = "Campo";
             // 
             // frmListadoOrdenado
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(511, 443);
+            this.ClientSize = new System.Drawing.Size(531, 447);
             this.Controls.Add(this.grpConsulta);
             this.Name = "frmListadoOrdenado";
             this.Text = "Listado de clientes ordenados";
