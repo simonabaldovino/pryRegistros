@@ -105,6 +105,7 @@
             // 
             // cboModo
             // 
+            this.cboModo.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cboModo.FormattingEnabled = true;
             this.cboModo.Items.AddRange(new object[] {
             "Ascendente",
@@ -126,10 +127,11 @@
             // 
             // cboCampo
             // 
+            this.cboCampo.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cboCampo.FormattingEnabled = true;
             this.cboCampo.Items.AddRange(new object[] {
             "Código",
-            "nombre",
+            "Nombre",
             "Límite",
             "Deuda"});
             this.cboCampo.Location = new System.Drawing.Point(92, 41);
@@ -155,6 +157,7 @@
             this.Controls.Add(this.grpConsulta);
             this.Name = "frmListadoOrdenado";
             this.Text = "Listado de clientes ordenados";
+            this.Load += new System.EventHandler(this.frmListadoOrdenado_Load);
             this.grpConsulta.ResumeLayout(false);
             this.grpConsulta.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvListado)).EndInit();

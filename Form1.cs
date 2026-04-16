@@ -70,7 +70,7 @@ namespace pryRegistros
         private void Form1_Load_1(object sender, EventArgs e)
         {
             btnCargar.Enabled = false;
-            precarga();
+            Vector.precarga();
             Listar();
         }
         private void ControlarCajas()

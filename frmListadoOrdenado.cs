@@ -63,6 +63,17 @@ namespace pryRegistros
                     }
                     break;
             }
+
+            dgvListado.Rows.Clear();
+            for (Int32 i = 0; i < Vector.IND; i++)
+            { 
+                dgvListado.Rows.Add(Vector.Clientes[i].Codigo, Vector.Clientes[i].Nombre, Vector.Clientes[i].Limite, Vector.Clientes[i].Deuda);
+            }
+        }
+
+        private void frmListadoOrdenado_Load(object sender, EventArgs e)
+        {
+            Vector.precarga();
         }
     }
 }
