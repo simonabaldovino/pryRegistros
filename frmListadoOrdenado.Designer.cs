@@ -155,7 +155,9 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(531, 447);
             this.Controls.Add(this.grpConsulta);
+            this.MaximizeBox = false;
             this.Name = "frmListadoOrdenado";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Listado de clientes ordenados";
             this.Load += new System.EventHandler(this.frmListadoOrdenado_Load);
             this.grpConsulta.ResumeLayout(false);

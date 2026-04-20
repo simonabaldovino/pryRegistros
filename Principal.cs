@@ -31,5 +31,19 @@ namespace pryRegistros
             formulario.Show();
 
         }
+
+        private void listadoDeTodosLosClientesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Form formulario = new frmListadoClientes();
+            formulario.MdiParent = this;
+            formulario.Show();
+        }
+
+        private void listadoDeClientesDeudoresToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Form formulario = new frmClientesDeudores();
+            formulario.MdiParent = this;
+            formulario.Show();
+        }
     }
 }

@@ -145,6 +145,5 @@ namespace pryRegistros
             Listar();
         }
 
-       
     }
 }
