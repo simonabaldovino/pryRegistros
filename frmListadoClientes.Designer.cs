@@ -68,7 +68,6 @@
             this.dgvListadoClientes.RowHeadersWidth = 4;
             this.dgvListadoClientes.Size = new System.Drawing.Size(406, 187);
             this.dgvListadoClientes.TabIndex = 0;
-            this.dgvListadoClientes.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvListadoClientes_CellContentClick);
             // 
             // Column1
             // 
@@ -99,7 +98,6 @@
             this.lblTotalDeudas.Size = new System.Drawing.Size(102, 16);
             this.lblTotalDeudas.TabIndex = 1;
             this.lblTotalDeudas.Text = "Total de deuda:";
-            this.lblTotalDeudas.Click += new System.EventHandler(this.lblTotalDeudas_Click);
             // 
             // lblPromedioDeuda
             // 
@@ -110,7 +108,6 @@
             this.lblPromedioDeuda.Size = new System.Drawing.Size(130, 16);
             this.lblPromedioDeuda.TabIndex = 3;
             this.lblPromedioDeuda.Text = "Promedio de deuda:";
-            this.lblPromedioDeuda.Click += new System.EventHandler(this.lblPromedioDeuda_Click);
             // 
             // lblCantidadClientes
             // 
@@ -121,7 +118,6 @@
             this.lblCantidadClientes.Size = new System.Drawing.Size(132, 16);
             this.lblCantidadClientes.TabIndex = 4;
             this.lblCantidadClientes.Text = "Cantidad de clientes:";
-            this.lblCantidadClientes.Click += new System.EventHandler(this.lblCantidadClientes_Click);
             // 
             // txtTotalDeuda
             // 
@@ -169,6 +165,7 @@
             this.Name = "frmListadoClientes";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Listado de clientes ";
+            this.Load += new System.EventHandler(this.frmListadoClientes_Load);
             this.gprListado.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvListadoClientes)).EndInit();
             this.ResumeLayout(false);

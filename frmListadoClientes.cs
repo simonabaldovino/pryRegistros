@@ -17,24 +17,7 @@ namespace pryRegistros
             InitializeComponent();
         }
 
-        private void lblPromedioDeuda_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void lblCantidadClientes_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void lblTotalDeudas_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        
-
-        private void dgvListadoClientes_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        private void ListadoDeudores()
         {
             Decimal total = 0;
             dgvListadoClientes.Rows.Clear();
@@ -44,6 +27,13 @@ namespace pryRegistros
                 total = total + Vector.Clientes[i].Deuda;
             }
             txtTotalDeuda.Text = total.ToString();
+        }
+      
+
+        private void frmListadoClientes_Load(object sender, EventArgs e)
+        {
+            Vector.precarga();
+            ListadoDeudores();
         }
     }
 }
