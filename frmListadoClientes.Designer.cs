@@ -50,7 +50,7 @@
             this.gprListado.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gprListado.Location = new System.Drawing.Point(21, 23);
             this.gprListado.Name = "gprListado";
-            this.gprListado.Size = new System.Drawing.Size(464, 246);
+            this.gprListado.Size = new System.Drawing.Size(464, 352);
             this.gprListado.TabIndex = 0;
             this.gprListado.TabStop = false;
             this.gprListado.Text = "Consulta de datos";
@@ -66,7 +66,7 @@
             this.dgvListadoClientes.Location = new System.Drawing.Point(34, 35);
             this.dgvListadoClientes.Name = "dgvListadoClientes";
             this.dgvListadoClientes.RowHeadersWidth = 4;
-            this.dgvListadoClientes.Size = new System.Drawing.Size(406, 187);
+            this.dgvListadoClientes.Size = new System.Drawing.Size(406, 294);
             this.dgvListadoClientes.TabIndex = 0;
             // 
             // Column1
@@ -93,7 +93,7 @@
             // 
             this.lblTotalDeudas.AutoSize = true;
             this.lblTotalDeudas.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTotalDeudas.Location = new System.Drawing.Point(205, 292);
+            this.lblTotalDeudas.Location = new System.Drawing.Point(205, 401);
             this.lblTotalDeudas.Name = "lblTotalDeudas";
             this.lblTotalDeudas.Size = new System.Drawing.Size(102, 16);
             this.lblTotalDeudas.TabIndex = 1;
@@ -103,7 +103,7 @@
             // 
             this.lblPromedioDeuda.AutoSize = true;
             this.lblPromedioDeuda.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPromedioDeuda.Location = new System.Drawing.Point(205, 373);
+            this.lblPromedioDeuda.Location = new System.Drawing.Point(205, 482);
             this.lblPromedioDeuda.Name = "lblPromedioDeuda";
             this.lblPromedioDeuda.Size = new System.Drawing.Size(130, 16);
             this.lblPromedioDeuda.TabIndex = 3;
@@ -113,7 +113,7 @@
             // 
             this.lblCantidadClientes.AutoSize = true;
             this.lblCantidadClientes.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCantidadClientes.Location = new System.Drawing.Point(203, 330);
+            this.lblCantidadClientes.Location = new System.Drawing.Point(203, 439);
             this.lblCantidadClientes.Name = "lblCantidadClientes";
             this.lblCantidadClientes.Size = new System.Drawing.Size(132, 16);
             this.lblCantidadClientes.TabIndex = 4;
@@ -122,7 +122,7 @@
             // txtTotalDeuda
             // 
             this.txtTotalDeuda.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtTotalDeuda.Location = new System.Drawing.Point(350, 288);
+            this.txtTotalDeuda.Location = new System.Drawing.Point(350, 397);
             this.txtTotalDeuda.Multiline = true;
             this.txtTotalDeuda.Name = "txtTotalDeuda";
             this.txtTotalDeuda.ReadOnly = true;
@@ -132,7 +132,7 @@
             // txtPromedioDeuda
             // 
             this.txtPromedioDeuda.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtPromedioDeuda.Location = new System.Drawing.Point(350, 369);
+            this.txtPromedioDeuda.Location = new System.Drawing.Point(350, 478);
             this.txtPromedioDeuda.Multiline = true;
             this.txtPromedioDeuda.Name = "txtPromedioDeuda";
             this.txtPromedioDeuda.ReadOnly = true;
@@ -142,7 +142,7 @@
             // txtCantidadClientes
             // 
             this.txtCantidadClientes.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtCantidadClientes.Location = new System.Drawing.Point(350, 329);
+            this.txtCantidadClientes.Location = new System.Drawing.Point(350, 438);
             this.txtCantidadClientes.Multiline = true;
             this.txtCantidadClientes.Name = "txtCantidadClientes";
             this.txtCantidadClientes.ReadOnly = true;
@@ -153,7 +153,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(509, 413);
+            this.ClientSize = new System.Drawing.Size(509, 522);
             this.Controls.Add(this.txtCantidadClientes);
             this.Controls.Add(this.txtPromedioDeuda);
             this.Controls.Add(this.txtTotalDeuda);

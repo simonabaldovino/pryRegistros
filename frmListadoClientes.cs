@@ -17,7 +17,7 @@ namespace pryRegistros
             InitializeComponent();
         }
 
-        private void ListadoDeudores()
+        private void ListadoClientes()
         {
             Decimal total = 0;
             dgvListadoClientes.Rows.Clear();
@@ -33,7 +33,8 @@ namespace pryRegistros
         private void frmListadoClientes_Load(object sender, EventArgs e)
         {
             Vector.precarga();
-            ListadoDeudores();
+            ListadoClientes();
         }
+
     }
 }
